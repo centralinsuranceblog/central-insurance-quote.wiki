@@ -3,7 +3,7 @@
 **Financial Protection against Property Damage:**
 Homeowners insurance is designed to protect your property from various perils, such as fire, vandalism, theft, and severe weather events. If your home sustains damage due to any of these covered events, your insurance policy will provide the necessary funds to repair or rebuild your home. For first-time homebuyers, this financial protection is vital, as it ensures that unexpected repair costs won't jeopardize your finances or leave you facing a significant financial burden.
 
-**Protection for Personal Property: **
+**Protection for Personal Property:**
 Your homeowners insurance extends to your personal property in addition to the physical construction of your house. Your insurance will assist in replacing your belongings if they are destroyed or stolen. This protection is priceless for first-time homebuyers since insurance guarantees that your investment in furniture, gadgets, clothing, and other stuff is protected against unforeseen circumstances.
 
 **Liability Protection for Accidents:**
